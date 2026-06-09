@@ -1,12 +1,4 @@
-- 👋 Hi, I’m @Bachan5023
-- 👀 I’m interested in Web development and trading 
-- 🌱 I’m currently learning javascript 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<!---
-Bachan5023/Bachan5023 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am Bachan Subedi, a self-driven learner focused on web development, programming fundamentals, and emerging technologies like AI and cybersecurity. I enjoy building practical digital solutions and improving my skills through hands-on projects.
+I have completed multiple certifications in areas including Front-End Development, Programming Basics, IT for Business, Cybersecurity fundamentals, and AI for Beginners, including Oracle Generative AI training. These have strengthened my understanding of both development and modern tech systems.
+Alongside certifications, I have built real projects such as a calculator web application and a business website, focusing on responsive design, usability, and clean user interface structure using HTML, CSS, and JavaScript.
+I am currently focused on improving my development skills further and working toward building more advanced projects that combine web development, AI, and real-world business use cases.”
